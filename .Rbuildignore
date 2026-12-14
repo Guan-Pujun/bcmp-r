@@ -1,0 +1,11 @@
+^docs$
+^\.github$
+^\.gitignore$
+^README\.md$
+^LICENSE\.md$
+^.*\.orig$
+^.*\.tar\.gz$
+^.*\.Rcheck$
+^TRASH$
+^CONTRIBUTING\.md$
+^SECURITY\.md$
